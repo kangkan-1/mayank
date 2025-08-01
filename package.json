@@ -1,0 +1,33 @@
+{
+  "name": "property-hub",
+  "version": "1.0.0",
+  "description": "A modern full-stack real estate web application",
+  "main": "backend/index.js",
+  "scripts": {
+    "start": "./start.sh",
+    "install-all": "npm install --prefix backend && npm install --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm start --prefix frontend",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "real-estate",
+    "property",
+    "react",
+    "nodejs",
+    "express",
+    "mongodb",
+    "full-stack"
+  ],
+  "author": "PropertyHub Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/property-hub.git"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
